@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Gizlilik politikası · iCloud Günlük Yedekleme</title>
+  <style>
+    body { margin: 0 auto; padding: 3rem 1.25rem; max-width: 42rem; font: 1.05rem/1.65 system-ui, sans-serif; }
+    h1, h2 { line-height: 1.25; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; }
+    code { overflow-wrap: anywhere; }
+    a { color: #13518a; }
+    @media (prefers-color-scheme: dark) { a { color: #9fcfff; } }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="index.html">iCloud Günlük Yedekleme</a></p>
+    <h1>Gizlilik politikası</h1>
+    <p>Bu politika, Mac üzerinde çalışan iCloud Günlük Yedekleme uygulamasının Google Drive bağlantısını ve dosya aktarımlarını açıklar.</p>
+    <h2>Hangi verilere erişilir?</h2>
+    <p>Uygulama, kullanıcının belirlediği Google hesabında <code>drive.file</code> iznini kullanır. Bu izin uygulamanın oluşturduğu veya kullanıcının uygulamayla kullanmayı seçtiği Drive dosyalarıyla sınırlıdır. Yedekleme kaynağı Mac’teki <code>iCloud_Drive_Yedekleme/gecici</code> klasörüdür.</p>
+    <h2>Dosyalar nasıl kullanılır?</h2>
+    <p>Dosya içerikleri ve göreli dosya adları, yedekleme amacıyla kullanıcının Google Drive hesabına gönderilir. Uygulama, içeriği doğrulamak için yüklediği dosyayı yeniden okur. Yedekleme ve doğrulama Mac ile Google Drive arasında rclone aracılığıyla yapılır.</p>
+    <h2>Saklama ve silme</h2>
+    <p>Drive’daki yedekleri kullanıcı hesabından yönetebilir ve silebilir. Başarılı doğrulama sonrasında uygulama Mac’teki geçici dosyayı siler. Dosya adı, boyut, SHA-256 özeti, hedef yol ve işlem sonucu gibi kayıtlar Mac’te tutulur. Google yetkilendirme bilgileri Mac’teki rclone yapılandırmasında saklanır.</p>
+    <h2>Bağlantıyı kaldırma ve iletişim</h2>
+    <p>Kullanıcı, <a href="https://myaccount.google.com/connections">Google Hesabı bağlantıları</a> üzerinden uygulamanın Drive erişimini kaldırabilir. Önceden yüklenen yedekler Drive hesabından, yerel günlükler ise Mac’ten ayrıca silinebilir.</p>
+    <p>Gizlilikle ilgili sorular için Google izin ekranında belirtilen kullanıcı destek adresi kullanılabilir.</p></main>
+</body>
+</html>
